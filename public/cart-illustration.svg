@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340">
+<defs>
+ <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#80c83d"/><stop offset="1" stop-color="#21984d"/></linearGradient>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#a9b9bd"/><stop offset="1" stop-color="#657b85"/></linearGradient>
+ <radialGradient id="red" cx=".3" cy=".25"><stop stop-color="#ff7960"/><stop offset="1" stop-color="#e43c30"/></radialGradient>
+ <radialGradient id="orange" cx=".3" cy=".25"><stop stop-color="#ffcd55"/><stop offset="1" stop-color="#f28b22"/></radialGradient>
+</defs>
+<ellipse cx="249" cy="313" rx="158" ry="12" fill="#dcebe0"/>
+<circle cx="383" cy="113" r="38" fill="#e6f8e5"/><circle cx="98" cy="153" r="25" fill="#f5fae5"/>
+<g fill="url(#leaf)" stroke="#278b47" stroke-width="2">
+ <path d="M146 151 Q91 102 103 80 Q122 79 143 112 Q108 59 130 48 Q155 54 163 108 Q148 52 173 40 Q192 61 180 110 Q205 62 220 78 Q218 119 175 153Z"/>
+ <path d="M308 134 Q287 84 302 67 Q321 70 326 98 Q329 49 350 48 Q363 73 341 114 Q369 74 383 86 Q381 119 342 142Z"/>
+</g>
+<g transform="rotate(18 238 100)">
+ <path d="M220 90 Q234 77 249 90 L238 153 Q229 161 224 145Z" fill="#f28124" stroke="#de681d" stroke-width="2"/>
+ <path d="M231 87 Q209 64 219 51 Q233 57 237 82 Q239 47 250 48 Q258 64 242 88Z" fill="url(#leaf)"/>
+ <path d="M223 104l13 5m-12 10 10 4" stroke="#d76a21" stroke-width="2"/>
+</g>
+<g fill="url(#orange)" stroke="#ea9328" stroke-width="2"><circle cx="279" cy="124" r="29"/><circle cx="343" cy="144" r="26"/><circle cx="213" cy="145" r="26"/></g>
+<g fill="url(#red)" stroke="#c83d30" stroke-width="2"><circle cx="163" cy="146" r="24"/><circle cx="260" cy="159" r="27"/><circle cx="310" cy="151" r="24"/><circle cx="195" cy="172" r="23"/></g>
+<g fill="#36974b"><path d="M151 129l12 3 8-8-3 12 12 2-16 1-8 7 2-11z"/><path d="M249 138l12 3 8-8-3 12 12 2-16 1-8 7 2-11z"/></g>
+<g fill="#b868b2" stroke="#97569d" stroke-width="1.5"><circle cx="363" cy="116" r="10"/><circle cx="379" cy="119" r="10"/><circle cx="369" cy="133" r="10"/><circle cx="355" cy="130" r="9"/><circle cx="375" cy="145" r="9"/><circle cx="361" cy="148" r="9"/><circle cx="369" cy="160" r="8"/></g>
+<g fill="none" stroke="url(#metal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M78 130h26l31 105h212l39-73H121"/>
+ <path d="M131 180h239m-234 18h224m-219 18h209M151 165l18 70m21-70 12 70m24-70 7 70m29-70 1 70m30-70-4 70m32-70-10 70m29-70-14 70m32-70-20 70"/>
+ <path d="M137 235l-9 23q-3 9 10 10h193m-166 0-14 21m155-21 13 21"/>
+</g>
+<path d="M74 130h29" stroke="#ed5b42" stroke-width="11" stroke-linecap="round"/>
+<g fill="#536873" stroke="#344951" stroke-width="2"><circle cx="149" cy="294" r="13"/><circle cx="322" cy="294" r="13"/></g>
+<g fill="#c4d1d1"><circle cx="149" cy="294" r="5"/><circle cx="322" cy="294" r="5"/></g>
+</svg>
